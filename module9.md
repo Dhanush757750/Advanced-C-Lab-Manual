@@ -1,132 +1,65 @@
-EXP NO:11 C PROGRAM TO DISPLAY STACK ELEMENTS USING AN ARRAY.
+# EXP NO:16 C PROGRAM TO SEARCH A GIVEN ELEMENT IN THE GIVEN LINKED LIST.
 
-Aim:
-To write a C program to display stack elements using an array.
-Algorithm:
-1.	Include Necessary Header Files
-2.	Declare Global Variables
-3.	Define the Display Function
-4.	Main Function (or Other Relevant Code)
-5.	Initialize the stack and top as needed.
-6.	Perform stack operations (push, pop, etc.).
-7.	Use the display function to visualize the stack's contents
+## Aim:
+To write a C program to search a given element in the given linked list.
+
+## Algorithm:
+1.	Define the structure for a node in a linked list.
+2.	Define the search function to find a specific character in the linked list.
+3.	Initialize the head of the linked list as needed.
+4.	Call the search function and perform other linked list operations as needed.
  
-Program:
+## Program:
 
-//type your code here
+```
+struct Node{
+    int data; 
+    struct Node *next;
+}*head;
 
-Output:
+void search(int data)
+{
+    struct Node *ptr;
+    int item=data,i=0,flag;
+    ptr=head;
+    if(ptr==NULL)
+    {
+        printf("Empty List\n");
+    }
+    else
+    {
+        while(ptr!=NULL)
+        {
+            if(ptr->data==item)
+            {
+                printf("item %d found at location %d",item,i+1);
+                flag=0;
+            }
+            i++;
+            ptr=ptr->next;
+        }
+        if(flag!=0)
+        {
+            printf("Item not found\n");
+        }
+    }
+}
+```
 
-//paste your output here
+## Output:
 
-
-
-Result:
-Thus, the program to display stack elements using an array is verified successfully.
- 
-
-EXP NO:12  PROGRAM TO PUSH THE GIVEN ELEMENT IN TO A STACK USING ARRAY.
-Aim:
-To create a C program to push the given element in to a stack using array.
-Algorithm:
-1.	Declare global variables for the stack size, top index, and the stack itself.
-2.	Define the push function to add a floating-point number to the stack.
-3.	Initialize the stack size, top index, and the stack itself.
-4.	Call the push function as needed.
- 
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
-
-
-
-
-Result:
-Thus, the program to push the given element in to a stack using array is verified successfully
-
-
- 
-EXP NO:13 C PROGRAM TO DISPLAY QUEUE ELEMENTS USING ARRAY.
-Aim:
-To write a C program to display queue elements using array
-
-Algorithm:
-1.	Declare global variables for the queue, rear, front, and iteration.
-2.	Define the display function to print the elements of the queue.
-3.	Initialize the queue, rear, and front as needed.
-4.	Call the display function and perform other queue operations as needed.
- 
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
+<img width="975" height="667" alt="437943642-8476216d-a7ee-4590-a510-3de520a36df3" src="https://github.com/user-attachments/assets/45a65aff-0172-4f25-a61b-3340df5b3765" />
 
 
-Result:
-Thus, the program to display queue elements using array is verified successfully.
+## Result:
+Thus, the program to search a given element in the given linked list is verified successfully.
 
+# EXP NO:17  PROGRAM TO INSERT A NODE IN A LINKED LIST.
 
- 
-EXP NO:14 C PROGRAM TO INSERT ELEMENTS IN QUEUE USING ARRAY.
-Aim:
-To write a C program to insert elements in queue using array.
+## Aim:
+To write a C program to insert a node in a linked list.
 
-Algorithm:
-1.	Declare global variables for the size, rear, front, and the queue itself.
-2.	Define the enqueue function to add a float to the queue.
-3.	Initialize the rear, front, and size of the queue as needed.
-4.	Call the enqueue function as needed.
-
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
-
-Result:
-Thus, the program to insert elements in queue using array is verified successfully.
-
-
-
- 
-EXP NO:15 C FUNCTION TO DELETE ELEMENTS IN QUEUE USING ARRAY
-
-
-
-Aim:
-
-To create a function in C that deletes an element from a queue implemented using an array.
-
-Algorithm:
-
-1.	Check if the Queue is Empty
-o	If the front pointer is -1, it means the queue is empty, and there are no elements to delete. Print a message indicating that the queue is empty.
-2.	Delete the Front Element
-o	If the queue is not empty, the element at the front index is deleted.
-o	Increment the front pointer by 1 to remove the element and point to the next element in the queue.
-3.	Check if the Queue Becomes Empty After Deletion:
-o	After deletion, check if the front pointer has passed the rear pointer (front > rear). If this is true, reset both front and rear to -1, indicating that the queue is now empty.
-4.	End the Function.
-
-
-
-Program:
-
-//type your code here
-
-Output:
-
-//paste your output here
-
-
-Result:
-Thus, the function that deletes an element from a queue implemented using an array is verified successfully.
+## Algorithm:
+1.	Define the structure for a node in a linked list
+2.	Define the insert function to insert a new node with character data at the end of the linked list.
+3.	Initialize the head of the linked list as needed.
